@@ -1,0 +1,585 @@
+/* Barra de navegación 1 */
+.nav{
+    height: 45px;
+    background-color: red;
+}
+
+.nav ul{
+    width: 100%;
+    height: 60px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    gap: 20px;
+    padding: 0 20px;
+
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+}
+.nav ul li{
+    list-style: none;
+    border-right: 2px solid white;
+    padding: 0 12px;
+
+}
+.nav ul li a{
+    font-size: 12px;
+}
+
+
+/* Logos y tamaño del primer nav */
+
+.Logos-rigth{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.Logos-rigth img{
+    height: 30px;
+    gap: 50px;
+}
+
+
+/* Logos y tamaño de los mismos del segundo nav */
+/* Logo del nacional */
+.Logos-left{
+    display: flex;
+    align-items: center;
+}
+
+.Logos-left img{
+    height: 90px;
+    border-right: 5px solid white;
+    padding: 0 10px;
+}
+
+/* REDES SOCIALES */
+.Logos-rigth2{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    font-size: 22px;
+}
+
+
+/* Lupa de busqueda */
+.buscador {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.lupa {
+  color: white;
+  font-size: 22px;
+}
+
+.buscador input {
+    background-color: white;
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+
+/* Titulo del verde */
+.Titulo{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+/* Barra de navegación 2 */
+.nav2 ul{
+    width: 100%;
+    height: 130px;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    gap: 20px;
+    padding: 0 20px;
+    margin-bottom: 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+.nav2 ul li{
+    list-style: none;
+
+}
+.menu ul li a{
+    font-size: 12px;
+}
+
+.menu a:hover{
+    color: red;
+}
+.menu li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;              
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.menu li i {
+  font-size: 20px;
+}
+
+
+/* Video */
+.video iframe{
+    border-top: 4px solid red;
+    width: 100%;
+    height: 600PX;
+
+}
+
+/* Ultimos partidos */
+.Ultimos{
+    padding: 0 200px;
+    display: flex;
+    width: 71%;
+    height: 400px;
+    gap: 20px;
+    display: flex;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+.clasico1{
+    display: flex;
+    text-align: center;
+    gap: 20px;
+    width: 60%;
+    align-items: center;
+}
+
+
+.Clasicos img{
+    display: flex;
+    flex-direction: column;
+    width: 30px;
+    height: 30px;
+}
+.Clasicos h2{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.Clasicos{
+    background-color: red;
+    border-radius: 10px;
+    color: white;
+    text-align: center;    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+}
+
+.Clasico{
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 1px solid;
+
+}
+
+
+/* Tablas de pocisiones */
+.Posiciones{
+    background-color: red;
+    border-radius: 10px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 60%;
+}
+
+.Posiciones h2, h3{
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+table th {
+    text-align: left;
+    padding-bottom: 8px;
+    color: #ccc;
+}
+
+table td {
+    padding: 6px 0;
+}
+
+
+/* PROXIMO PARTIDO */
+
+.clasico2{
+    display: flex;
+    padding: 0 475px;
+    gap: 20px;
+    width: 60%;
+}
+
+.Clasicos2 img{
+    display: flex;
+    width: 60px;
+    height: 60px;
+}
+
+.Clasicos2{
+    background-color: blue;
+    border-radius: 10px;
+    color: white;
+    text-align: center;    
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    width: 100%;
+    height: 300px;
+}
+
+.Clasico2{
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 1px solid;
+
+}
+
+
+
+/* Contenedor general */
+.container2 {
+  max-width: 1200px;
+  margin: 60px 70px;
+  padding: 0 20px;
+}
+
+/* Tarjeta principal */
+.PYV {
+  display: flex;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+}
+
+/* Columna izquierda */
+.content2 {
+  width: 40%;
+  padding: 50px;
+}
+
+.content2 h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.parrafo {
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+/* Botón */
+.boton {
+  display: inline-block;
+  background: blue;
+  color: #ffffff;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.boton:hover {
+  background: red;
+}
+
+/* Columna derecha (video) */
+.video2 {
+  width: 60%;
+  position: relative;
+}
+
+.video2 iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); 
+}
+
+
+
+/* Pie de la pagina */
+.footer {
+  background-color: blue;
+  color: #fff;
+  padding: 60px 20px 30px;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+
+/* MENÚ */
+.footer-menu {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 40px;
+}
+
+.footer-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-menu li {
+  margin: 10px 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-menu li:hover {
+  color: red; 
+}
+
+/* CONTACTO */
+.footer-contact {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 50px;
+}
+
+.footer-contact p {
+  margin: 8px 0;
+}
+
+/* POLÍTICAS */
+.footer-policies p {
+  margin: 18px 0;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* DERECHOS DE AUTOR */
+.footer-copy {
+  margin-top: 40px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+
+
+
+
+
+/* TABLET (≤ 992px) */
+
+@media (max-width: 992px) {
+
+  /* NAVS */
+  .nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    height: auto;
+  }
+
+  .nav2 ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    height: auto;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .menu {
+    display: flex;
+    gap: 20px;
+  }
+
+  /* VIDEO PRINCIPAL */
+  .video iframe {
+    height: 400px;
+  }
+
+  /* SECCIÓN ÚLTIMOS */
+  .Ultimos {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .Posiciones {
+    width: 100%;
+  }
+
+  /* PRÓXIMO PARTIDO */
+  .clasico2 {
+    padding: 0;
+    justify-content: center;
+    width: 100%;
+  }
+
+  /* CARD VIDEO */
+  .PYV {
+    flex-direction: column;
+  }
+
+  .content2,
+  .video2 {
+    width: 100%;
+  }
+
+  .video2 {
+    height: 300px;
+    position: relative;
+  }
+
+  /* FOOTER */
+  .footer-contact {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+
+
+/* CELULAR (576px) */
+
+@media (max-width: 576px) {
+
+  /* NAV SUPERIOR */
+  .nav ul {
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+  }
+
+  .nav ul li {
+    border-right: none;
+  }
+
+  .Logos-rigth {
+    justify-content: center;
+  }
+
+  /* NAV PRINCIPAL */
+  .nav2 ul {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .Logos-left img {
+    height: 70px;
+    border-right: none;
+  }
+
+  .Titulo h1 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .Logos-rigth2 {
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  .buscador input {
+    width: 140px;
+  }
+
+  /* VIDEO PRINCIPAL */
+  .video iframe {
+    height: 220px;
+  }
+
+  /* ÚLTIMOS PARTIDOS */
+  .clasico1 {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  /* TABLAS */
+  table {
+    font-size: 14px;
+  }
+
+  /* PRÓXIMO PARTIDO */
+  .Clasicos2 {
+    height: auto;
+    padding: 20px;
+  }
+
+  .clasico2 {
+    flex-direction: column;
+  }
+
+  /* CARD VIDEO */
+  .container2 {
+    margin: 30px 10px;
+  }
+
+  .content2 {
+    padding: 25px;
+  }
+
+  .content2 h2 {
+    font-size: 24px;
+  }
+
+  .video2 {
+    height: 220px;
+  }
+
+  /* FOOTER */
+  .footer-menu {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-policies p {
+    font-size: 14px;
+  }
+
+  .footer-copy {
+    font-size: 12px;
+  }
+}
+

@@ -1,0 +1,443 @@
+/* Barra de navegación 1 */
+.nav{
+    height: 45px;
+    background-color: red;
+}
+
+.nav ul{
+    width: 100%;
+    height: 60px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    gap: 20px;
+    padding: 0 20px;
+
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+}
+.nav ul li{
+    list-style: none;
+    border-right: 2px solid white;
+    padding: 0 12px;
+
+}
+.nav ul li a{
+    font-size: 12px;
+}
+
+
+/* Logos y tamaño del primer nav */
+
+.Logos-rigth{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.Logos-rigth img{
+    height: 30px;
+    gap: 50px;
+}
+
+
+/* Logos y tamaño de los mismos del segundo nav */
+/* Logo del nacional */
+.Logos-left{
+    display: flex;
+    align-items: center;
+}
+
+.Logos-left img{
+    height: 90px;
+    border-right: 5px solid white;
+    padding: 0 10px;
+}
+
+/* REDES SOCIALES */
+.Logos-rigth2{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    font-size: 22px;
+}
+
+
+/* Lupa de busqueda */
+.buscador {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.lupa {
+  color: white;
+  font-size: 22px;
+}
+
+.buscador input {
+background-color: white;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+
+
+/* Titulo del verde */
+.Titulo{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+/* Barra de navegación 2 */
+.nav2 ul{
+    width: 100%;
+    height: 130px;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    gap: 20px;
+    padding: 0 20px;
+    margin-bottom: 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+.nav2 ul li{
+    list-style: none;
+
+}
+.menu ul li a{
+    font-size: 12px;
+}
+
+.menu a:hover{
+    color: red;
+}
+.menu li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;              
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.menu li i {
+  font-size: 20px;
+}
+
+
+/* Boleta */
+.clasico2B{
+    display: flex;
+    padding: 0 475px;
+    gap: 20px;
+    width: 60%;
+}
+
+.Clasicos2B img{
+    display: flex;
+    width: 60px;
+    height: 60px;
+}
+
+.Clasicos2B{
+    border-radius: 10px;
+    color: black;
+    text-align: center;    
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.Clasico2B{
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 1px solid;
+
+}
+
+
+/* Nombre */
+.unidadB h3{
+    font-size: 14px;
+    font-weight: 600;
+    margin: 15px 0 10px;
+}
+
+/* Precio */
+.precioB {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+/* Botón */
+.unidadB button {
+    background: red;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.unidadB button:hover {
+    background: blue;
+}
+
+
+
+
+/* Pie de la pagina */
+.footer {
+  background-color: blue;
+  color: #fff;
+  padding: 60px 20px 30px;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+
+/* MENÚ */
+.footer-menu {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 40px;
+}
+
+.footer-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-menu li {
+  margin: 10px 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-menu li:hover {
+  color: red; 
+}
+
+/* CONTACTO */
+.footer-contact {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 50px;
+}
+
+.footer-contact p {
+  margin: 8px 0;
+}
+
+/* POLÍTICAS */
+.footer-policies p {
+  margin: 18px 0;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* DERECHOS DE AUTOR */
+.footer-copy {
+  margin-top: 40px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Responsive */
+/* TABLET (≤ 992px) */
+
+@media (max-width: 992px) {
+
+  /* NAV SUPERIOR */
+  .nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    height: auto;
+  }
+
+  .nav ul li {
+    border-right: none;
+  }
+
+  .Logos-rigth {
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  /* NAV PRINCIPAL */
+  .nav2 ul {
+    flex-wrap: wrap;
+    height: auto;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .menu {
+    display: flex;
+    gap: 20px;
+  }
+
+  .Logos-left img {
+    height: 80px;
+    border-right: none;
+  }
+
+  /* BOLETA */
+  .clasico2B {
+    padding: 0;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .Clasico2B {
+    justify-content: center;
+  }
+
+  .unidadB {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* FOOTER */
+  .footer-contact {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-menu {
+    gap: 40px;
+  }
+}
+
+
+/* CELULAR (≤ 576px) */
+
+@media (max-width: 576px) {
+
+  /* NAV 1 */
+  .nav ul {
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .nav ul li {
+    padding: 5px 0;
+  }
+
+  /* NAV 2 */
+  .nav2 ul {
+    flex-direction: column;
+    height: auto;
+    gap: 15px;
+    padding: 20px 10px;
+  }
+
+  .Titulo h1 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .menu li a {
+    font-size: 16px;
+  }
+
+  .Logos-rigth2 {
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 20px;
+    gap: 15px;
+  }
+
+  .buscador input {
+    width: 140px;
+  }
+
+  /* BOLETA */
+  .Clasicos2B {
+    padding: 20px 10px;
+    font-size: 16px;
+  }
+
+  .clasico2B {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .Clasico2B img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .Clasico2B h2 {
+    font-size: 18px;
+  }
+
+  .unidadB h3 {
+    font-size: 16px;
+  }
+
+  .precioB {
+    font-size: 20px;
+  }
+
+  .unidadB button {
+    width: 100%;
+    padding: 12px;
+  }
+
+  /* FOOTER */
+  .footer-menu {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-contact {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-policies p {
+    font-size: 14px;
+  }
+
+  .footer-copy {
+    font-size: 12px;
+  }
+}

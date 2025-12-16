@@ -1,0 +1,383 @@
+/* Barra de navegación 1 */
+.nav{
+    height: 45px;
+    background-color: red;
+}
+
+.nav ul{
+    width: 100%;
+    height: 60px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    gap: 20px;
+    padding: 0 20px;
+
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+}
+.nav ul li{
+    list-style: none;
+    border-right: 2px solid white;
+    padding: 0 12px;
+
+}
+.nav ul li a{
+    font-size: 12px;
+}
+
+
+/* Logos y tamaño del primer nav */
+
+.Logos-rigth{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.Logos-rigth img{
+    height: 30px;
+    gap: 50px;
+}
+
+
+/* Logos y tamaño de los mismos del segundo nav */
+/* Logo del nacional */
+.Logos-left{
+    display: flex;
+    align-items: center;
+}
+
+.Logos-left img{
+    height: 90px;
+    border-right: 5px solid white;
+    padding: 0 10px;
+}
+
+/* REDES SOCIALES */
+.Logos-rigth2{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    font-size: 22px;
+}
+
+
+/* Lupa de busqueda */
+.buscador {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.lupa {
+  color: white;
+  font-size: 22px;
+}
+
+.buscador input {
+background-color: white;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+
+
+/* Titulo del verde */
+.Titulo{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+/* Barra de navegación 2 */
+.nav2 ul{
+    width: 100%;
+    height: 130px;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    gap: 20px;
+    padding: 0 20px;
+    margin-bottom: 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+.nav2 ul li{
+    list-style: none;
+
+}
+.menu ul li a{
+    font-size: 12px;
+}
+
+.menu a:hover{
+    color: red;
+}
+.menu li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;              
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.menu li i {
+  font-size: 20px;
+}
+
+/* Formulario abonados */
+
+
+form{
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding: 20px;
+    margin-left: 35%;
+    width: 400px;
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+
+Nombre{
+    border: 2px white solid;
+    align-items: flex-start;
+}
+
+input{
+    padding: 10px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.input2{
+    padding: 10px;
+    background-color: blue;
+    border-radius: 5px;
+    color: white;
+}
+.input3{
+    padding: 10px;
+    background-color: red;
+    border-radius: 5px;
+    color: white;
+}
+
+
+/* Pie de la pagina */
+.footer {
+  background-color: blue;
+  color: #fff;
+  padding: 60px 20px 30px;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+
+/* MENÚ */
+.footer-menu {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 40px;
+}
+
+.footer-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-menu li {
+  margin: 10px 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-menu li:hover {
+  color: red; 
+}
+
+/* CONTACTO */
+.footer-contact {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 50px;
+}
+
+.footer-contact p {
+  margin: 8px 0;
+}
+
+/* POLÍTICAS */
+.footer-policies p {
+  margin: 18px 0;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* DERECHOS DE AUTOR */
+.footer-copy {
+  margin-top: 40px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Responsive */
+/* TABLET (≤ 992px) */
+
+@media (max-width: 992px) {
+
+  /* NAV SUPERIOR */
+  .nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    height: auto;
+  }
+
+  /* NAV PRINCIPAL */
+  .nav2 ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    height: auto;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .menu {
+    display: flex;
+    gap: 20px;
+  }
+
+  /* FORMULARIO */
+  form {
+    margin: 30px auto;
+    width: 90%;
+  }
+
+  /* FOOTER */
+  .footer-contact {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+
+
+/* CELULAR (≤ 576px) */
+
+@media (max-width: 576px) {
+
+  /* NAV 1 */
+  .nav ul {
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .nav ul li {
+    border-right: none;
+    padding: 5px 0;
+  }
+
+  .Logos-rigth {
+    justify-content: center;
+  }
+
+  /* NAV 2 */
+  .nav2 ul {
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .Logos-left img {
+    height: 70px;
+    border-right: none;
+  }
+
+  .Titulo h1 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .Logos-rigth2 {
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  .buscador input {
+    width: 140px;
+  }
+
+  /* FORMULARIO */
+  form {
+    width: 95%;
+    padding: 20px;
+  }
+
+  form h1 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  label {
+    font-size: 14px;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+  }
+
+  fieldset {
+    padding: 10px;
+  }
+
+  /* FOOTER */
+  .footer-menu {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-policies p {
+    font-size: 14px;
+  }
+
+  .footer-copy {
+    font-size: 12px;
+  }
+}
